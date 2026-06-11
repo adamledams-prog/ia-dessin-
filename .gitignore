@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Build
+.next/
+out/
+dist/
+build/
+*.egg-info/
+
+# ML artifacts
+ml/checkpoints/
+ml/data/raw/
+ml/data/processed/
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & cache
+*.log
+logs/
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker volumes
+postgres_data/
+redis_data/
